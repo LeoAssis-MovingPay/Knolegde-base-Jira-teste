@@ -20,12 +20,13 @@ revisada pelo responsável no Slack e publicada aqui.
 > Gerado automaticamente por `scripts/gerar_indice.py` — não edite entre os marcadores.
 
 <!-- INDICE:INICIO -->
-**Total:** 7 notas
+**Total:** 8 notas
 
-### BackOffice (2)
+### BackOffice (3)
 
 | Nota | Tickets | Tipo | Atualizada em |
 |---|---|---|---|
+| [Logo estoura a linha em Vendas Não Integradas](dsmm/backoffice/logo-estoura-a-linha-em-vendas-nao-integradas.md) | DSMM-506 | bug | 2026-11-27 |
 | [Adição do campo 'observação' em relatório de transferências no Console Contas a Pagar](dsmm/backoffice/adicao-do-campo-observacao-em-relatorio-de-transferencias-no.md) | DSMM-30 | bug | 2026-11-17 |
 | [Transações não exibidas na tela de visualização sem filtro de Estabelecimento Comercial (EC)](dsmm/backoffice/transacoes-nao-exibidas-na-tela-de-visualizacao-sem-filtro.md) | DSMM-66 | bug | 2026-11-17 |
 

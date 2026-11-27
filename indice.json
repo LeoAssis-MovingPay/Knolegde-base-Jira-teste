@@ -22,6 +22,28 @@
   "resumo": "O relatório de transferências no console de Contas a Pagar não exibia a descrição do motivo de cancelamento de lotes, presente no campo `observacao`. Isso ocorria porque o campo não era incluído na consulta do backend nem processado pelas funções de exportação no frontend. A correção envolveu adicionar o campo `transferencias.observacao` na model de transferências do backend e nas funções de const"
  },
  {
+  "caminho": "dsmm/backoffice/logo-estoura-a-linha-em-vendas-nao-integradas.md",
+  "titulo": "Logo estoura a linha em Vendas Não Integradas",
+  "sistema": "BackOffice",
+  "tipo": "bug",
+  "tags": [
+   "dsmm",
+   "bug",
+   "backoffice",
+   "logo",
+   "ui",
+   "front-end",
+   "tabela",
+   "bandeira",
+   "css"
+  ],
+  "tickets": [
+   "DSMM-506"
+  ],
+  "atualizado": "2026-11-27",
+  "resumo": "Na tela de Vendas Não Integradas do Console, logos de algumas bandeiras (como VR, Goodcard e Pluxee) apareciam em tamanho excessivo, estourando a linha da tabela e cobrindo outras colunas. Isso ocorria porque o componente que desenhava o logo não aplicava restrição de tamanho, exibindo a imagem com as dimensões originais do arquivo. A solução foi ajustar o componente para limitar o tamanho do logo"
+ },
+ {
   "caminho": "dsmm/backoffice/transacoes-nao-exibidas-na-tela-de-visualizacao-sem-filtro.md",
   "titulo": "Transações não exibidas na tela de visualização sem filtro de Estabelecimento Comercial (EC)",
   "sistema": "BackOffice",
